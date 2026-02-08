@@ -1,4 +1,4 @@
-def gcd(a, b):
+def gcd(a: int, b: int) -> int:
     """
     Calculate the Greatest Common Divisor (GCD) of two integers
     using the Euclidean algorithm.
